@@ -20,6 +20,7 @@
 | `.claude/skills/vybor-strategii-zapuska/SKILL.md` | выбор стратегии запуска: квиз, лендинг, лид-магнит, подписная; МК, РСЯ или поиск |
 | `.claude/skills/auditor-posadochnyh/SKILL.md` | аудит посадочной, «почему не конвертит» |
 | `.claude/skills/usilitel-pervogo-ekrana/SKILL.md` | заголовок, оффер, первый экран лендинга, концепции для A/B-теста |
+| `.claude/skills/pns-offer/SKILL.md` | разработка и внедрение ПНС, первый шаг, переход к основному продукту и экономика двухходовой продажи |
 | `.claude/skills/seo-teg-podskazki/SKILL.md` | title, description, H1 и ключевые слова страницы как подсказка Директу |
 | `.claude/skills/rsya-creative-prompts/SKILL.md` | промпты для картинок РСЯ |
 
